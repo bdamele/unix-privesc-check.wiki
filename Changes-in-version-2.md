@@ -1,20 +1,20 @@
 # Changes to unix-privesc-check in Version 2 #
 
-The SVN tag "r2\_0" onwards (and trunk) contain a completely new codebase for unix-privesc-check.
+The version 2.0 onwards contain a completely new codebase for unix-privesc-check.
 
-It is modular and coded much more cleanly.  It contains a significant number of checks that were not present in v1 of the codebase.
+It is modular and coded much more cleanly. It contains a significant number of checks that were not present in [v1](https://github.com/inquisb/unix-privesc-check/tree/1_x) of the codebase.
 
-# Which Version Should I Use? #
+# Which version should I use? #
 
 Until version 2 has been debugged and stabilised, you should probably use both versions.
 
-Version 2 will perform some extra checks.  It is also more regularly maintained.
+Version 2 will perform some extra checks. It is also more regularly maintained.
 
-Version 1 contains some checks that have not been ported across.  It is more mature and stable.
+Version 1 contains some checks that have not been ported across. It is more mature and stable.
 
 # Comparison of Features #
 
-| **UPCv1 ID** | **UPCv2 Check Name** | **Description of Check** | **Comment** |
+| **UPCv1 ID** | **UPCv2 Check Name** | **UPCv1 Description of Check** | **Comment** |
 |:-------------|:---------------------|:-------------------------|:------------|
 | UPC001 | privileged\_writable, group\_writable, world\_writable (partially) | $O\_MESSAGE\_STACK The user $O\_FILE\_USER can write to $O\_FILE | we need to add to lib/misc/privileges xinetd |
 | UPC002 | privileged\_writable, group\_writable, world\_writable (partially) | $O\_MESSAGE\_STACK The group $O\_FILE\_GROUP can write to $O\_FILE | we need to add to lib/misc/privileges xinetd |
@@ -58,5 +58,3 @@ Version 1 contains some checks that have not been ported across.  It is more mat
 | UPC041 | privileged\_ssp | SSP not enabled |  |
 | UPC042 | privileged\_ssp | SSP not enabled |  |
 | UPC043 | TODO | fscaps shell script, may be vulnerable to race attacks |  |
-
-TODO: Also list in the table above any new features in UPCv2 which are absent from UPCv1.
