@@ -44,6 +44,7 @@ Version 1 contains some checks that have not been ported across. It is more matu
 | UPC026 | ssh\_agent, ssh\_key | Unencrypted private SSH key found in $KEY |  |
 | UPC027 | credentials | Public SSH Key Found in $HOMEDIR/.ssh/authorized\_keys | We only list identified authorized\_keys file, do not parse its content |
 | UPC028 | ssh\_agent | There are SSH agents running on this system |  |
+| UPC029 | ssh\_agent | SSH Agent has keys loaded [SSH_AUTH_SOCK=$SSH_AUTH_SOCK] |  |
 | UPC030 | gpg\_agent | There are GPG agents running on this system |  |
 | UPC031 | system\_nx | No NX |  |
 | UPC032 | system\_nx | No NX logging |  |
